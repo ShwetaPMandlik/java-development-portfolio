@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fd57b69e-8c50-4226-8236-2f2c3a2c3e18" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/JAVADevPractices.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/sujee/IdeaProjects/JAVADevPractices" value="3NqDVQhw3yBDofEJyhdnpxPhrBL" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0029488223169816" />
+      <entry key="MS500" value="2.0303195526703752" />
+      <entry key="S2" value="7.2042279748422775" />
+      <entry key="S5" value="15.248633559339407" />
+      <entry key="S10" value="28.824734302200163" />
+      <entry key="S30" value="76.40337588996785" />
+      <entry key="S60" value="119.72595874288754" />
+      <entry key="M2" value="163.46283470582904" />
+      <entry key="M5" value="265.3882353442731" />
+      <entry key="M10" value="435.8177905091313" />
+      <entry key="M15" value="583.9458127939744" />
+      <entry key="M30" value="886.2774504761325" />
+      <entry key="H1" value="1164.8621859898444" />
+      <entry key="H2" value="1361.618851890957" />
+      <entry key="H4" value="1479.801501578159" />
+      <entry key="D1" value="1590.4172652220977" />
+      <entry key="W1" value="1610.5997809836258" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.7989776428360894E-241" />
+      <entry key="S10" value="7.181133550918352E-121" />
+      <entry key="S30" value="2.218488443273978E-40" />
+      <entry key="S60" value="3.2610372220704233E-20" />
+      <entry key="M2" value="4.0173850775786153E-10" />
+      <entry key="M5" value="4.5754977077865967E-4" />
+      <entry key="M10" value="0.04782097095640002" />
+      <entry key="M15" value="0.22527687486005063" />
+      <entry key="M30" value="1.061289428309164" />
+      <entry key="H1" value="2.303560153178433" />
+      <entry key="H2" value="3.3937839424290557" />
+      <entry key="H4" value="4.119333463299797" />
+      <entry key="D1" value="4.841123271901968" />
+      <entry key="W1" value="4.976988014088192" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9488639059870779" />
+      <entry key="MS500" value="2.007790316944179" />
+      <entry key="S2" value="7.183029273516636" />
+      <entry key="S5" value="15.228730416519737" />
+      <entry key="S10" value="28.805605353082747" />
+      <entry key="S30" value="76.38694109532416" />
+      <entry key="S60" value="119.71300800804852" />
+      <entry key="M2" value="163.4539092871609" />
+      <entry key="M5" value="265.38277013693283" />
+      <entry key="M10" value="435.86027669255475" />
+      <entry key="M15" value="584.1655248739804" />
+      <entry key="M30" value="887.332874516904" />
+      <entry key="H1" value="1167.1608887244827" />
+      <entry key="H2" value="1365.0094146755239" />
+      <entry key="H4" value="1483.9189677919394" />
+      <entry key="D1" value="1595.2580353684396" />
+      <entry key="W1" value="1615.5767174324271" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NqDP1wFPkSwwAn9HbQuu3AnsOQ" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BillOperators.executor": "Run",
+    "Application.CafeBill.executor": "Run",
+    "Application.CafeTypes.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MoneyCasting.executor": "Run",
+    "Application.OrderVariables.executor": "Run",
+    "Application.ReceiptText.executor": "Run",
+    "Application.cafeOrderDesk.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/sujee/IdeaProjects/JAVADevPractices/src/Main.java",
+    "settings.editor.selected.configurable": "com.github.copilot.settings.customization.CustomizationConfigurable"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fd57b69e-8c50-4226-8236-2f2c3a2c3e18" name="Changes" comment="" />
+      <created>1797965680458</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797965680458</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
